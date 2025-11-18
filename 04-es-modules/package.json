@@ -11,8 +11,6 @@
   "license": "ISC",
   "type": "module",
   "dependencies": {
-    "is-even": "^1.0.0",
-    "superheroes": "^4.0.0",
-    "superheros": "^1.0.0"
+    "is-even": "^1.0.0"
   }
 }
